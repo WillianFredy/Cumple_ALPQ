@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Carta para Ada Luz</title>
+  <meta name="description" content="Una carta especial de cumpleaños para Kath." />
+  <meta property="og:title" content="Carta para Kath" />
+  <meta property="og:description" content="Una carta especial de cumpleaños." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/carta.css">
+</head>
+<body>
+  <p class="hint">Tengo algo para ti, espero que te guste. 💌❤️</p>
+
+  <div class="envelope" tabindex="0" role="img" aria-label="Sobre de carta. Pasa el cursor para abrir.">
+    <div class="envelope-inner">
+      <div class="envelope-front">
+        <div class="postage-stamp" aria-hidden="true">
+          <svg fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12 21s-6.7-4.35-9.33-8.28C.7 9.7 2.1 6 5.6 5.1c1.8-.46 3.7.1 5.05 1.4L12 7.9l1.35-1.4c1.35-1.3 3.25-1.86 5.05-1.4 3.5.9 4.9 4.6 2.93 7.62C18.7 16.65 12 21 12 21z"/>
+          </svg>
+        </div>
+        <div class="address">
+          <p><span>Para:</span> <span>Ada Luz</span></p>
+          <p><span>De:</span> <span>Willian</span></p>
+        </div>
+      </div>
+
+      <div class="envelope-back">
+        <div class="top-fold"></div>
+        <div class="letter">
+          <img src="https://img.freepik.com/vector-premium/pulgar-dedos-imprimir-marca-huella-dactilar-amor-corazon_53500-1839.jpg" alt="Ilustración de huella con corazón" class="custom-image">
+          <p>Hoy no es un día cualquiera, <span class="highlight">es el día en que el mundo tuvo la suerte de recibirte.</span></p>
+          <p>Y yo, con un poco de suerte, tuve la fortuna de encontrarte en mi camino, <span class="highlight">con esa luz tan tuya que hace especiales hasta los momentos más sencillos.</span></p>
+          <p>Ada Luz, <span class="highlight">no sé si lo sabes,</span></p>
+          <p>pero hay momentos contigo que guardo como pequeños tesoros, <span class="highlight">sonrisas, miradas y conversaciones que significan mucho para mí.</span></p>
+          <p>Eres mi amiga, mi alegría inesperada, <span class="highlight">esa persona que, sin darse cuenta, se ganó un lugar muy especial en mis pensamientos.</span></p>
+          <p>Quizás hay sentimientos que no necesitan explicarse, <span class="highlight">palabras que se quedan guardadas y momentos que quisiera repetir una y otra vez.</span></p>
+          <p>Hoy solo deseo que seas muy feliz, <span class="highlight">que la vida te regale motivos para sonreír y sueños por cumplir.</span></p>
+          <p>Que nunca te falten razones para brillar, <span class="highlight">porque tienes una luz que merece iluminar muchos días más.</span></p>
+          <p>Incluso en la distancia y en los silencios, hay personas que uno no deja de recordar, <span class="highlight">y tú eres una de ellas.</span></p>
+          <p>—Willian. <span class="highlight">Con todo el cariño que a veces no sé expresar.</span></p>
+          <img src="https://img.freepik.com/fotos-premium/imagen-flores-amarillas-palabras-sol-citadas-ella_1191871-60686.jpg" alt="Flores amarillas" class="custom-image2">
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="audio-wrap">
+    <audio controls>
+      <source src="assets/audio/musica.mp3" type="audio/mpeg">
+      Tu navegador no soporta el elemento de audio.
+    </audio>
+  </div>
+
+  <a class="back-link" href="index.html">← Volver</a>
+  <script>
+    (function () {
+      var env = document.querySelector('.envelope');
+      if (!env) return;
+      env.addEventListener('click', function () {
+        env.classList.toggle('is-open');
+      });
+    })();
+  </script>
+</body>
+</html>
